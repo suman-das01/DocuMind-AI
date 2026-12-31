@@ -1,0 +1,18 @@
+{
+  "question": "How many days are allowed for returns?",
+  "documents": [
+    {
+      "name": "Store policy • 2025",
+      "pages": [
+        "We ship every Tuesday.",
+        "Returns are allowed for 14 days after delivery."
+      ]
+    },
+    {
+      "name": "Store policy • 2026",
+      "pages": [
+        "Returns are allowed for 30 days after delivery. Keep the original receipt."
+      ]
+    }
+  ]
+}
